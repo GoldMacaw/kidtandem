@@ -1,0 +1,87 @@
+# Kidtandem
+
+> Kidtandem is the co-parenting app for separated parents: one custody schedule shared between two homes, on iPhone, iPad and Mac.
+
+Coming soon to the App Store. Free to start, with no Kidtandem account to create.
+
+## Features
+- One clear schedule for two homes: One colour per parent, one glance, and you know. By day, week, month or year, with handovers, activities and last-minute changes.
+- Swap a day, without a fight: A request comes in. Accept it, decline it or suggest something else. Until someone says yes, the schedule stays as it is.
+- Holidays, simple to manage: Official school holidays and bank holidays, in a growing number of countries and regions. Elsewhere, add your own dates in a few taps.
+- The emergency card, always there: Allergies, treatments, doctor, numbers to call. Open to whoever is caring for the children, and never a paid feature.
+- Relatives too, without seeing it all: A grandparent or nanny sees their care days and the emergency card. Not your messages, not your notes.
+
+## Free
+- Schedule with ready-made patterns
+- School and bank holidays
+- Replies to change requests
+- Messages between parents
+- Notebook and emergency card
+- Activities and private vault
+- Up to 3 children and 1 relative
+
+## Premium
+- Shared expenses and a clear balance
+- Propose a change
+- Your own pattern, day by day
+- Unlimited children and relatives
+- Tone help for calmer messages
+- Yearly summary and night counter
+- Documents and parenting agreement
+- Access for a mediator
+- Prices: £69.99 a year with a 14-day free trial, or £7.99 a month. Prefer to pay once? Premium for life: £199.99 or €229.99.
+
+## Questions
+### What is Kidtandem?
+Kidtandem is an app for iPhone, iPad and Mac that helps separated parents organise their children's lives across two homes. It brings together the custody schedule, holidays, change requests, messages between parents, expenses and the emergency card.
+
+### What if the other parent doesn't want the app?
+You can start without them and keep the schedule on your side. You can invite them whenever you like, for free.
+
+### Do we each need to pay for a subscription?
+No. One Premium purchase covers both parents and the whole Kidtandem family.
+
+### Which custody patterns can I use?
+Ready-made patterns include alternate weeks, 2-2-3, 2-2-5-5, every other weekend, and main residence plus weekends. With Premium you can also build your own, day by day.
+
+### Does it work for a blended family?
+Yes. Each child has their own schedule with their own parents. Lou and Noa can go between Alex and Kim while Mia goes between Alex and Sam.
+
+### Is there an Android version?
+No. Kidtandem runs on iPhone, iPad and Mac, and sharing goes through iCloud.
+
+### What happens if I stop Premium?
+You keep the free version, and everything you entered stays readable. The emergency card is never a paid feature.
+
+### Can the app be used as evidence?
+No. Kidtandem is an organisation tool. It is not a legal tool or a source of evidence, and it does not replace a lawyer or a mediator.
+
+## Languages
+- [Français](https://goldmacaw.github.io/kidtandem/fr/)
+- [English](https://goldmacaw.github.io/kidtandem/en/)
+- [Deutsch](https://goldmacaw.github.io/kidtandem/de/)
+- [Italiano](https://goldmacaw.github.io/kidtandem/it/)
+- [Español](https://goldmacaw.github.io/kidtandem/es/)
+- [Português](https://goldmacaw.github.io/kidtandem/pt/)
+- [Español (Latinoamérica)](https://goldmacaw.github.io/kidtandem/es-419/)
+- [Português (Brasil)](https://goldmacaw.github.io/kidtandem/pt-BR/)
+- [Nederlands](https://goldmacaw.github.io/kidtandem/nl/)
+- [Català](https://goldmacaw.github.io/kidtandem/ca/)
+- [Svenska](https://goldmacaw.github.io/kidtandem/sv/)
+- [Dansk](https://goldmacaw.github.io/kidtandem/da/)
+- [Norsk](https://goldmacaw.github.io/kidtandem/nb/)
+- [Suomi](https://goldmacaw.github.io/kidtandem/fi/)
+- [Polski](https://goldmacaw.github.io/kidtandem/pl/)
+- [Čeština](https://goldmacaw.github.io/kidtandem/cs/)
+- [Slovenčina](https://goldmacaw.github.io/kidtandem/sk/)
+- [Slovenščina](https://goldmacaw.github.io/kidtandem/sl/)
+- [Hrvatski](https://goldmacaw.github.io/kidtandem/hr/)
+- [Magyar](https://goldmacaw.github.io/kidtandem/hu/)
+- [Lietuvių](https://goldmacaw.github.io/kidtandem/lt/)
+- [Latviešu](https://goldmacaw.github.io/kidtandem/lv/)
+- [Eesti](https://goldmacaw.github.io/kidtandem/et/)
+- [Română](https://goldmacaw.github.io/kidtandem/ro/)
+- [Ελληνικά](https://goldmacaw.github.io/kidtandem/el/)
+- [Türkçe](https://goldmacaw.github.io/kidtandem/tr/)
+- [Українська](https://goldmacaw.github.io/kidtandem/uk/)
+- [Русский](https://goldmacaw.github.io/kidtandem/ru/)
