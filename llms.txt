@@ -9,7 +9,7 @@ Coming soon to the App Store. Free to start, with no KidTandem account to create
 - Swap a day, without a fight: A request comes in. Accept it, decline it or suggest something else. Until someone says yes, the schedule stays as it is.
 - Holidays, simple to manage: Official school holidays and bank holidays, in a growing number of countries and regions. Elsewhere, add your own dates in a few taps.
 - The emergency card, always there: Allergies, treatments, doctor, numbers to call. Open to whoever is caring for the children, and never a paid feature.
-- Relatives too, without seeing it all: A grandparent or nanny sees their care days and the emergency card. Not your messages, not your notes.
+- Relatives too, without seeing it all: A grandparent or nanny sees the care requests you send them and, once they say yes, the emergency card. Not your messages, not your notes.
 
 ## Free
 - Schedule with ready-made patterns
