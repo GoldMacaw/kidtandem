@@ -1,8 +1,8 @@
-# Kidtandem
+# KidTandem
 
-> Kidtandem is the co-parenting app for separated parents: one custody schedule shared between two homes, on iPhone, iPad and Mac.
+> KidTandem is the co-parenting app for separated parents: one custody schedule shared between two homes, on iPhone, iPad and Mac.
 
-Coming soon to the App Store. Free to start, with no Kidtandem account to create.
+Coming soon to the App Store. Free to start, with no KidTandem account to create.
 
 ## Features
 - One clear schedule for two homes: One colour per parent, one glance, and you know. By day, week, month or year, with handovers, activities and last-minute changes.
@@ -32,14 +32,14 @@ Coming soon to the App Store. Free to start, with no Kidtandem account to create
 - Prices: £69.99 a year with a 14-day free trial, or £7.99 a month. Prefer to pay once? Premium for life: £199.99 or €229.99.
 
 ## Questions
-### What is Kidtandem?
-Kidtandem is an app for iPhone, iPad and Mac that helps separated parents organise their children's lives across two homes. It brings together the custody schedule, holidays, change requests, messages between parents, expenses and the emergency card.
+### What is KidTandem?
+KidTandem is an app for iPhone, iPad and Mac that helps separated parents organise their children's lives across two homes. It brings together the custody schedule, holidays, change requests, messages between parents, expenses and the emergency card.
 
 ### What if the other parent doesn't want the app?
 You can start without them and keep the schedule on your side. You can invite them whenever you like, for free.
 
 ### Do we each need to pay for a subscription?
-No. One Premium purchase covers both parents and the whole Kidtandem family.
+No. One Premium purchase covers both parents and the whole KidTandem family.
 
 ### Which custody patterns can I use?
 Ready-made patterns include alternate weeks, 2-2-3, 2-2-5-5, every other weekend, and main residence plus weekends. With Premium you can also build your own, day by day.
@@ -48,13 +48,13 @@ Ready-made patterns include alternate weeks, 2-2-3, 2-2-5-5, every other weekend
 Yes. Each child has their own schedule with their own parents. Lou and Noa can go between Alex and Kim while Mia goes between Alex and Sam.
 
 ### Is there an Android version?
-No. Kidtandem runs on iPhone, iPad and Mac, and sharing goes through iCloud.
+No. KidTandem runs on iPhone, iPad and Mac, and sharing goes through iCloud.
 
 ### What happens if I stop Premium?
 You keep the free version, and everything you entered stays readable. The emergency card is never a paid feature.
 
 ### Can the app be used as evidence?
-No. Kidtandem is an organisation tool. It is not a legal tool or a source of evidence, and it does not replace a lawyer or a mediator.
+No. KidTandem is an organisation tool. It is not a legal tool or a source of evidence, and it does not replace a lawyer or a mediator.
 
 ## Languages
 - [Français](https://goldmacaw.github.io/kidtandem/fr/)
