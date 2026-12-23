@@ -1,15 +1,19 @@
 # KidTandem
 
-> KidTandem is the co-parenting app for separated parents: one custody schedule shared between two homes, on iPhone, iPad and Mac.
+> The custody schedule app for organised parents. Schedule, holidays, activities and expenses, in one place for you both.
 
-Coming soon to the App Store. Free to start, with no KidTandem account to create.
+Coming soon to the App Store, first in Switzerland and a few other countries. Free to start, and one Premium purchase for both parents.
 
 ## Features
-- One clear schedule for two homes: One colour per parent, one glance, and you know. By day, week, month or year, with handovers, activities and last-minute changes.
-- Swap a day, without a fight: A request comes in. Accept it, decline it or suggest something else. Until someone says yes, the schedule stays as it is.
-- Holidays, simple to manage: Official school holidays and bank holidays, in a growing number of countries and regions. Elsewhere, add your own dates in a few taps.
-- The emergency card, always there: Allergies, treatments, doctor, numbers to call. Open to whoever is caring for the children, and never a paid feature.
-- Relatives too, without seeing it all: A grandparent or nanny sees the care requests you send them and, once they say yes, the emergency card. Not your messages, not your notes.
+- One look, and you know. Where each child is, until when, and what's next for them.
+- One request. One answer. Yes, no, or another idea. Until someone says yes, the schedule doesn't move.
+- One schedule. The same for you both. Custody, activities, holidays, surprises. From a day to a year.
+- Holidays, made simple. Official school and bank holidays, in a growing number of countries and regions. Elsewhere, you add your own dates in a few taps.
+- The numbers are clear. Every expense is noted with its receipt and split the way you agreed. You both see the same balance.
+- Now you both know. Football, school play, outings: everything has its day, time and place. With an alert the day before, if you like.
+- One reminder, and they remember. Older children build the habit at their own pace. No scores, no blame.
+- It's already there. Doctor, insurance, emergency contact: the card goes with whoever looks after the children. And it's never a paid feature.
+- Start without them. Schedule, activities, notebook, emergency card, private notes: it all works with one parent. And if the other joins you, everything is ready.
 
 ## Free
 - Schedule with ready-made patterns
@@ -21,25 +25,32 @@ Coming soon to the App Store. Free to start, with no KidTandem account to create
 - Up to 3 children and 1 relative
 
 ## Premium
-- Shared expenses and a clear balance
 - Propose a change
+- Shared expenses and a clear balance
 - Your own pattern, day by day
+- Documents and parenting agreement
+- Independence reminders for older children
 - Unlimited children and relatives
 - Tone help for calmer messages
 - Yearly summary and night counter
-- Documents and parenting agreement
 - Access for a mediator
-- Prices: £69.99 a year with a 14-day free trial, or £7.99 a month. Prefer to pay once? Premium for life: £199.99 or €229.99.
+- Prices: CHF 59 a year with a 14-day free trial, or CHF 6.90 a month. Prefer to pay once? Premium for life: CHF 179. Prices in Switzerland. In other countries, the App Store shows the local price.
 
 ## Questions
 ### What is KidTandem?
-KidTandem is an app for iPhone, iPad and Mac that helps separated parents organise their children's lives across two homes. It brings together the custody schedule, holidays, change requests, messages between parents, expenses and the emergency card.
+KidTandem is an app for iPhone and iPad that helps separated parents organise their children's lives across two homes. It brings together the custody schedule, holidays, activities, messages between parents, expenses and the emergency card. It also works for families under the same roof.
+
+### Do you have to be separated to use KidTandem?
+No. The app also works for parents who live together: activities, events, holidays, emergency card and relatives who look after the children. The custody tools are there for those who need them.
 
 ### What if the other parent doesn't want the app?
 You can start without them and keep the schedule on your side. You can invite them whenever you like, for free.
 
 ### Do we each need to pay for a subscription?
 No. One Premium purchase covers both parents and the whole KidTandem family.
+
+### What does a grandparent or babysitter see?
+Only the requests you send them. Once they say yes, also the emergency card of the children concerned, until the care ends. Never your messages or your notes. Access can be stopped at any time. One relative is included for free, several with Premium.
 
 ### Which custody patterns can I use?
 Ready-made patterns include alternate weeks, 2-2-3, 2-2-5-5, every other weekend, and main residence plus weekends. With Premium you can also build your own, day by day.
@@ -48,7 +59,10 @@ Ready-made patterns include alternate weeks, 2-2-3, 2-2-5-5, every other weekend
 Yes. Each child has their own schedule with their own parents. Lou and Noa can go between Alex and Kim while Mia goes between Alex and Sam.
 
 ### Is there an Android version?
-No. KidTandem runs on iPhone, iPad and Mac, and sharing goes through iCloud.
+No. KidTandem runs on iPhone and iPad, and sharing goes through iCloud. So to share, both parents need one of these devices. One parent can also use the app on their own. Your data stays on the device where you enter it: it doesn't move by itself from your iPhone to your iPad.
+
+### Which countries is KidTandem available in?
+KidTandem launches first in these countries and territories: Bolivia, Chile, Colombia, Costa Rica, Dominican Republic, Guatemala, Honduras, Hong Kong, New Zealand, Panama and Switzerland. The list may grow. The other parent and your relatives must also be able to download KidTandem: their App Store account must be in one of these countries.
 
 ### What happens if I stop Premium?
 You keep the free version, and everything you entered stays readable. The emergency card is never a paid feature.
