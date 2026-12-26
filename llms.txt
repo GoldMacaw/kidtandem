@@ -34,6 +34,9 @@ Coming soon to the App Store, first in Switzerland and a few other countries. Fr
 - Tone help for calmer messages
 - Yearly summary and night counter
 - Access for a mediator
+- Messages with your relatives
+- A relative’s access until a date you choose
+- Tone help and reading the parenting agreement need a device and a language that support Apple Intelligence.
 - Prices: CHF 59 a year with a 14-day free trial, or CHF 6.90 a month. Prefer to pay once? Premium for life: CHF 179. Prices in Switzerland. In other countries, the App Store shows the local price.
 
 ## Questions
@@ -51,6 +54,9 @@ No. One Premium purchase covers both parents and the whole KidTandem family.
 
 ### What does a grandparent or babysitter see?
 Only the requests you send them. Once they say yes, also the emergency card of the children concerned, until the care ends. Never your messages or your notes. Either parent can ask for the access to be stopped at any time. One relative is included for free, several with Premium.
+
+### Can my child have their own access?
+Yes, and it’s free. Access does not open before the age of 10. At any age and in every country, a parent must give the child’s age range and confirm that they have parental responsibility. What they see: where they sleep over the next 60 days, without the town or the address. Their activities, events and reminders. The first names of the brothers and sisters concerned. No messages, notes, health information or expenses. They cannot send messages. The other parent is told just before access opens, or when they join the family.
 
 ### Which custody patterns can I use?
 Ready-made patterns include alternate weeks, 2-2-3, 2-2-5-5, every other weekend, and main residence plus weekends. With Premium you can also build your own, day by day.
